@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>لوحة تحكم RoyalShop</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header class="admin-header">
+    <div class="admin-header-inner">
+      <div class="admin-brand">
+        <div class="admin-logo-spin">RS</div>
+        <div class="admin-brand-text">
+          <span class="admin-brand-title">RoyalShop Admin</span>
+          <span class="admin-brand-sub">لوحة تحكم المتجر</span>
+        </div>
+      </div>
+      <div class="admin-header-right">
+        <a href="../ecommerce-site/index.html" target="_blank" class="admin-store-link">الانتقال إلى المتجر</a>
+        <button class="admin-lang-btn">AR / EN</button>
+        <div class="admin-user-pill">مدير النظام</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <nav class="admin-nav">
+        <button class="admin-nav-link active" data-section="overview">الواجهة الرئيسية</button>
+        <button class="admin-nav-link" data-section="products">المنتجات</button>
+        <button class="admin-nav-link" data-section="orders">الطلبات</button>
+        <button class="admin-nav-link" data-section="customers">العملاء</button>
+        <button class="admin-nav-link" data-section="reports">التقارير والتحليلات</button>
+        <button class="admin-nav-link" data-section="content">محتوى الصفحات</button>
+        <button class="admin-nav-link" data-section="appearance">الألوان والهوية</button>
+        <button class="admin-nav-link" data-section="coupons">أكواد الخصم</button>
+        <button class="admin-nav-link" data-section="settings">الإعدادات العامة</button>
+      </nav>
+    </aside>
+
+    <main class="admin-main">
+      <section class="admin-section" id="section-overview">
+        <h2>نظرة عامة</h2>
+        <div class="dash-grid">
+          <div class="dash-card">
+            <h3>إجمالي المنتجات</h3>
+            <p class="dash-number">25</p>
+          </div>
+          <div class="dash-card">
+            <h3>إجمالي الطلبات (تجريبي)</h3>
+            <p class="dash-number">0</p>
+          </div>
+          <div class="dash-card">
+            <h3>أكثر منتج مبيعاً</h3>
+            <p class="dash-text">يتم ربطه لاحقاً بقاعدة البيانات</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="admin-section hidden" id="section-products">
+        <header class="section-header">
+          <h2>إدارة المنتجات</h2>
+          <div>
+            <button class="primary-btn">+ إضافة منتج</button>
+            <button class="secondary-btn" id="resetSalesBtn">تصفير مبيعات كل المنتجات</button>
+          </div>
+        </header>
+        <p class="section-hint">هنا يتم إدارة المنتجات (إضافة / تعديل / حذف) وربطها مع المتجر.</p>
+      </section>
+
+      <section class="admin-section hidden" id="section-orders">
+        <header class="section-header">
+          <h2>إدارة الطلبات</h2>
+          <button class="secondary-btn">تحديث القائمة</button>
+        </header>
+        <p class="section-hint">عرض الطلبات المكتملة وقيمة كل طلب.</p>
+      </section>
+
+      <section class="admin-section hidden" id="section-customers">
+        <header class="section-header">
+          <h2>العملاء</h2>
+        </header>
+        <p class="section-hint">قسم مستقبلي لإدارة بيانات العملاء.</p>
+      </section>
+
+      <section class="admin-section hidden" id="section-reports">
+        <header class="section-header">
+          <h2>التقارير والتحليلات</h2>
+        </header>
+        <p class="section-hint">سيعرض هذا القسم أكثر المنتجات مبيعاً والأرباح المتوقعة.</p>
+      </section>
+
+      <section class="admin-section hidden" id="section-content">
+        <header class="section-header">
+          <h2>محتوى الصفحات</h2>
+          <button class="primary-btn">تعديل نصوص الصفحة الرئيسية</button>
+        </header>
+        <p class="section-hint">التحكم في النصوص والصور الظاهرة في الموقع الرئيسي.</p>
+      </section>
+
+      <section class="admin-section hidden" id="section-appearance">
+        <header class="section-header">
+          <h2>الألوان والهوية البصرية</h2>
+        </header>
+        <p class="section-hint">هنا يمكنك تغيير الألوان الأساسية والشعار مستقبلاً.</p>
+      </section>
+
+      <section class="admin-section hidden" id="section-coupons">
+        <header class="section-header">
+          <h2>أكواد الخصم</h2>
+          <button class="primary-btn">+ إضافة كود خصم</button>
+        </header>
+        <p class="section-hint">قسم لإدارة كوبونات الخصم.</p>
+      </section>
+
+      <section class="admin-section hidden" id="section-settings">
+        <header class="section-header">
+          <h2>الإعدادات العامة</h2>
+        </header>
+        <p class="section-hint">إعدادات عامة للمنصة (اسم المتجر، لغة افتراضية، ...).</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

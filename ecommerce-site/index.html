@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>متجر إلكتروني احترافي</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <div class="brand-logo-spin"></div>
+        <span class="brand-name">RoyalShop</span>
+      </div>
+      <nav class="main-nav">
+        <a href="#hero" class="nav-link" data-i18n="nav_home">الصفحة الرئيسية</a>
+        <a href="#products" class="nav-link" data-i18n="nav_products">المنتجات</a>
+      </nav>
+      <button class="lang-toggle-btn" id="langToggleBtn">AR / EN</button>
+      <button class="cart-toggle" id="cartToggleBtn">🛒 السلة (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <section class="hero" id="hero">
+      <div class="container hero-content">
+        <div class="hero-logo-wrap">
+          <div class="hero-logo-orbit">
+            <div class="hero-logo-core">RS</div>
+          </div>
+          <div class="hero-title-block">
+            <h1 data-i18n="hero_title">RoyalShop</h1>
+            <p data-i18n="hero_subtitle">منصّة تجارة إلكترونية جاهزة للتخصيص بجودة عالية، متجاوبة مع كل الأجهزة.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="container">
+        <h2 data-i18n="products_title">المنتجات</h2>
+        <div class="products-grid" id="productsGrid">
+          <!-- تُحقن المنتجات ديناميكياً من JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <aside class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h2 data-i18n="cart_title">سلة التسوق</h2>
+        <button class="close-cart" id="closeCartBtn">✕</button>
+      </div>
+      <div class="cart-body">
+        <ul class="cart-items" id="cartItems">
+          <!-- عناصر السلة -->
+        </ul>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total" data-i18n-wrapper="cart_total_label">
+          <span data-i18n="cart_total_label">الإجمالي:</span>
+          <span id="cartTotal">0.00</span> $
+        </div>
+        <button class="checkout-btn" id="checkoutBtn" data-i18n="checkout_button">إتمام الطلب</button>
+      </div>
+    </aside>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <p>© <span id="year"></span> <span data-i18n="footer_rights">جميع الحقوق محفوظة لمتجرك الإلكتروني.</span></p>
+        <p class="footer-note" data-i18n="footer_note">هذا قالب احترافي جاهز للتخصيص والبيع.</p>
+      </div>
+      <div class="footer-right">
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
